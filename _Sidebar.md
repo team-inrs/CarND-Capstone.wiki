@@ -1,1 +1,1 @@
-[How to use Mike's code](www.google.com)
+[How to use Mike's code](https://github.com/team-inrs/CarND-Capstone/wiki/How-to-use-Mike's-Code)
